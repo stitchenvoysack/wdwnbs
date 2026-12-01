@@ -1,0 +1,8 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+services:
+  option-desk:
+    build: .
+    ports:
+      - "${OPTION_DESK_WEB_PORT:-8000}:8000"
+    env_file: .env
+    restart: unless-stopped
